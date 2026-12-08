@@ -1,0 +1,8 @@
+node_modules/
+client/node_modules/
+client/dist/
+cloudflared.exe
+*.zip
+server/data/*.sqlite-wal
+server/data/*.sqlite-shm
+.env

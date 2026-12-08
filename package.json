@@ -1,0 +1,21 @@
+{
+  "name": "dineflow-saas",
+  "version": "1.0.0",
+  "description": "Multi-Restaurant SaaS Platform with Master Admin, Virtual Coin Wallet, Auto-Debit Subscriptions, Commission Engine, Vendor KOT Portal, and Customer Web App",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "npm install && npm --prefix client install && npm --prefix client run build",
+    "dev": "node --watch server/index.js",
+    "start": "node server/index.js",
+    "build:client": "npm --prefix client run build",
+    "dev:client": "npm --prefix client run dev"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4"
+  }
+}
